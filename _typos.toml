@@ -19,7 +19,7 @@ unparseable = "unparseable"
 [default.extend-identifiers]
 # OSM's own vocabulary is British-spelled. Tag keys and relation roles are data,
 # not prose — correcting them would break the files they describe, so exempt
-# each one by its exact identifier rather than whitelisting the word "centre".
+# each one by its exact identifier rather than allowing the word "centre".
 admin_centre = "admin_centre"
 
 [files]
